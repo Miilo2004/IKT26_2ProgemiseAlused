@@ -7,7 +7,7 @@
             Console.WriteLine("Kirjutab faili läbi konsooli");
 
             //see on asukot, kuhu fail salvestatakse
-            string filePath = "C:/Users/opilane/Desktop/Uus Tekstidokument.txt";
+            string filePath = "C:/Users/opilane/Desktop/WriteToFile.txt";
             //siin on tekst, mis kirjutatakse faili
             string input = Console.ReadLine();
 
