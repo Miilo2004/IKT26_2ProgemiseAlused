@@ -36,7 +36,7 @@ namespace FileWordReader
             catch (Exception e)
             {
                 Console.WriteLine("Faili ei saa lugeda");
-                //Console.WriteLine(e.Message);
+                Console.WriteLine(e.Message);
                 throw;
             }
         }
