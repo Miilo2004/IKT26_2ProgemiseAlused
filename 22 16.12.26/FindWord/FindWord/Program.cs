@@ -12,6 +12,8 @@ namespace FindWord
                 "Kus - tähistab tundmatut tähte");
 
             string valik = Console.ReadLine();
+            //K välja kutsutav meetodis on parameeter, siis
+            //tuleb välja kutsumise kohas lisada ka parameeter sulgudesse
             WordFinder(valik);
         }
 
